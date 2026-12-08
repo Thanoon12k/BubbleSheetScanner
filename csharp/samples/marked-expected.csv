@@ -1,0 +1,11 @@
+template,question,status,answer,key,match,A_fill,B_fill,C_fill,D_fill
+BSS-DEMO-10-V1,1,Valid,A,A,yes,0.983,0.000,0.000,0.000
+BSS-DEMO-10-V1,2,Multiple,,B,review,0.000,0.983,0.983,0.000
+BSS-DEMO-10-V1,3,Blank,,C,review,0.000,0.000,0.000,0.000
+BSS-DEMO-10-V1,4,Uncertain,,D,review,0.000,0.000,0.000,0.473
+BSS-DEMO-10-V1,5,Uncertain,,A,review,0.983,0.000,0.316,0.000
+BSS-DEMO-10-V1,6,Valid,B,B,yes,0.000,0.983,0.000,0.000
+BSS-DEMO-10-V1,7,Valid,C,C,yes,0.000,0.000,0.983,0.000
+BSS-DEMO-10-V1,8,Valid,D,D,yes,0.000,0.000,0.000,0.983
+BSS-DEMO-10-V1,9,Valid,A,A,yes,0.983,0.000,0.000,0.000
+BSS-DEMO-10-V1,10,Valid,B,B,yes,0.000,0.983,0.000,0.000

@@ -1,0 +1,26 @@
+<Application x:Class="Bubble.Windows.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <SolidColorBrush x:Key="Bg" Color="#0F1A2C"/>
+        <SolidColorBrush x:Key="Panel" Color="#1A2B42"/>
+        <SolidColorBrush x:Key="Ink" Color="#F2F6FA"/>
+        <SolidColorBrush x:Key="Muted" Color="#B9CADD"/>
+        <SolidColorBrush x:Key="Accent" Color="#8FE8D6"/>
+        <SolidColorBrush x:Key="Border" Color="#405874"/>
+        <Style TargetType="TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource Ink}"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+        </Style>
+        <Style TargetType="Button">
+            <Setter Property="Margin" Value="0,0,8,8"/>
+            <Setter Property="Padding" Value="14,8"/>
+            <Setter Property="Background" Value="#2D4664"/>
+            <Setter Property="Foreground" Value="{StaticResource Ink}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource Border}"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="MinHeight" Value="42"/>
+        </Style>
+    </Application.Resources>
+</Application>
